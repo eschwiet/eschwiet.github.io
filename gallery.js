@@ -30,7 +30,9 @@
   function sync() {
     clearTimeout(timer);
     motionButton.hidden = motion.matches;
-    motionButton.textContent = stopped ? "Resume automatic rotation" : "Stop automatic rotation";
+    const label = stopped ? "Play" : "Pause";
+    motionButton.textContent = label;
+    motionButton.setAttribute("aria-label", label + " automatic slideshow rotation");
     if (!blocked()) timer = setTimeout(() => change(1, false), Math.max(0, nextAt - Date.now()));
   }
   async function change(delta, manual) {
