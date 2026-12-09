@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="has-sticky-header">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Edward W. Schwieterman is an astrobiologist at UC Riverside studying the atmospheres, climates, and potential signs of life of rocky exoplanets.">
   <meta name="author" content="Edward W. Schwieterman">
-<title>Edward W. Schwieterman | Astrobiologist and Planetary Scientist at UC Riverside</title>
-  <link rel="stylesheet" href="style.55a510b4.css?v=20261209">
+<title>Edward W. Schwieterman | Astrobiologist at UC Riverside</title>
+  <link rel="stylesheet" href="style.55a510b4.css?v=20261209-header">
   <style>
     .earth-history-figure { margin-top: 1rem; max-width: 36rem; }
     .earth-history-figure figcaption { margin-top: .5rem; }
@@ -27,6 +27,7 @@
     }
   </style>
   <script defer src="gallery.1b3657ec.js"></script>
+  <script defer src="site-header.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -119,20 +120,35 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
+  <header class="header sticky-header">
     <div class="shell bar">
       <a class="brand" href="index.html" aria-label="Edward Schwieterman home"><span class="orbit" aria-hidden="true"></span><span>Edward W. Schwieterman</span></a>
-      <div class="nav-cluster"><nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#appearances">Media</a><a href="#gallery">Gallery</a><a href="documents/SchwietermanCV.pdf">CV <span class="pdf">(PDF)</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#appearances">Media</a>
+        <a href="#gallery">Gallery</a>
+        <a href="documents/SchwietermanCV.pdf">CV <span class="pdf">(PDF)</span></a>
       </nav>
-      </div>
+      <details class="section-menu">
+        <summary>Jump to section</summary>
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#appearances">Media</a>
+          <a href="#gallery">Gallery</a>
+          <a href="documents/SchwietermanCV.pdf">CV <span class="pdf">(PDF)</span></a>
+        </nav>
+      </details>
     </div>
   </header>
   <main id="main" tabindex="-1">
     <section class="hero science-hero" aria-labelledby="hero-title">
       <div class="shell science-hero-grid">
         <div class="hero-content">
-          <p class="eyebrow">Astrobiologist and Planetary Scientist at UC Riverside</p>
+          <p class="eyebrow">Astrobiologist at UC Riverside</p>
           <h1 id="hero-title">How can we recognize life on another world?</h1>
           <p>I study planetary atmospheres and what their light can tell us about the presence or absence of life.</p>
           <div class="actions"><a class="button" href="#research">Explore my research <span aria-hidden="true">↓</span></a><a class="button button-light" href="documents/SchwietermanCV.pdf">View CV (PDF)</a></div>
@@ -153,7 +169,7 @@
       </div>
     </section>
 
-    <section class="shell section about" id="about" aria-labelledby="about-title">
+    <section class="shell section about" id="about" aria-labelledby="about-title" tabindex="-1">
       <div>
         <p class="eyebrow accent">01 / About me</p>
         <h2 id="about-title">Earth gives us a place to start.</h2>
@@ -165,7 +181,7 @@
       <figure class="portrait"><img src="assets/eddie.jpg" alt="Portrait of Eddie Schwieterman" width="1120" height="840" loading="lazy"><figcaption><strong>Eddie Schwieterman</strong><br>Associate Professor of Astrobiology</figcaption></figure>
     </section>
 
-    <section class="research section" id="research" aria-labelledby="research-title">
+    <section class="research section" id="research" aria-labelledby="research-title" tabindex="-1">
       <div class="shell">
         <div class="section-heading">
           <div><p class="eyebrow accent">02 / Research</p><h2 id="research-title">Reading the light of distant worlds</h2></div>
@@ -253,7 +269,7 @@
       </div>
     </section>
 
-    <section class="section shell teaching" id="teaching" aria-labelledby="teaching-title">
+    <section class="section shell teaching" id="teaching" aria-labelledby="teaching-title" tabindex="-1">
       <div class="earth teaching-images">
         <figure class="teaching-photo"><img src="assets/teaching-student-success-center-redacted.jpg" width="760" height="552" loading="lazy" alt="Edward Schwieterman teaching about exoplanets beneath a wraparound projection in a circular lecture hall."><figcaption>Teaching at UC Riverside’s Student Success Center.</figcaption></figure>
         <figure class="family-portrait"><a href="assets/voyager-family-portrait.jpg"><img src="assets/voyager-family-portrait.jpg" width="620" height="500" loading="lazy" alt="Voyager 1’s views of six planets from the Solar System Family Portrait"></a><figcaption><a href="https://science.nasa.gov/photojournal/solar-system-portrait-views-of-6-planets/">Solar System Family Portrait</a> · NASA/JPL-Caltech / Voyager 1</figcaption></figure>
@@ -274,7 +290,7 @@
         <a class="plain-link" href="https://epsci.ucr.edu/">UCR Earth and Planetary Sciences <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-    <section class="appearances section" id="appearances" aria-labelledby="appearances-title">
+    <section class="appearances section" id="appearances" aria-labelledby="appearances-title" tabindex="-1">
       <div class="shell">
         <div class="section-heading">
           <div><p class="eyebrow accent">04 / Public appearances</p><h2 id="appearances-title">Talks, interviews &amp; press</h2></div>
@@ -324,7 +340,7 @@
         </ul>
       </div>
     </section>
-    <section class="shell section gallery" id="gallery" aria-labelledby="gallery-title">
+    <section class="shell section gallery" id="gallery" aria-labelledby="gallery-title" tabindex="-1">
       <div class="section-heading">
         <div><p class="eyebrow accent">05 / Image gallery</p><h2 id="gallery-title">From concept to spectrum</h2></div>
         <p class="lead">Illustrations and published figures about the connections between planets, atmospheres, and the light we measure.</p>
