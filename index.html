@@ -13,6 +13,17 @@
     @media (min-width: 40rem) {
       .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+    @media (min-width: 48rem) {
+      .earth-history {
+        display: grid;
+        grid-template: "timeline explanation" / minmax(0, 1.15fr) minmax(0, 1fr);
+        align-items: start;
+        gap: clamp(1.5rem, 4vw, 3rem);
+        max-width: none;
+      }
+      .earth-history-copy { grid-area: explanation; }
+      .earth-history-figure { grid-area: timeline; margin-top: 0; }
+    }
   </style>
   <script defer src="gallery.1b3657ec.js"></script>
   <script type="application/ld+json">
@@ -192,9 +203,11 @@
             </details>
           </figure>
         </aside>
-        <section class="earth-note" aria-labelledby="earth-history-title">
-          <h3 id="earth-history-title">Would a telescope recognize early Earth?</h3>
-          <p>Earth was inhabited long before its atmosphere became rich in oxygen. With the Alternative Earths team, I connected evidence from ancient rocks with models of what a distant telescope might have seen. Comparing those spectra with today’s Earth helps us ask which signs of life could have been visible at different times and which wavelengths a future telescope should measure.</p>
+        <section class="earth-note earth-history" aria-labelledby="earth-history-title">
+          <div class="earth-history-copy">
+            <h3 id="earth-history-title">Would a telescope recognize early Earth?</h3>
+            <p>Earth was inhabited long before its atmosphere became rich in oxygen. With the Alternative Earths team, I connected evidence from ancient rocks with models of what a distant telescope might have seen. Comparing those spectra with today’s Earth helps us ask which signs of life could have been visible at different times and which wavelengths a future telescope should measure.</p>
+          </div>
           <figure class="earth-history-figure">
             <a class="full-figure" href="assets/earth-biosignature-detectability-timeline.png" aria-labelledby="earth-history-full-size earth-history-figure-title">
               <img src="assets/earth-biosignature-detectability-timeline.png" width="1014" height="672" loading="lazy" alt="Conceptual timeline of gas detectability. Methane is above the detection threshold in the Archean, ozone is near it in the mid-Proterozoic, and oxygen and ozone are above it in the Phanerozoic.">
