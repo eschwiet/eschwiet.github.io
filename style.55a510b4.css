@@ -90,8 +90,8 @@ figcaption{font-size:.82rem;line-height:1.45;margin-top:.65rem;color:var(--muted
 .earth-note h3+p{margin-top:.8rem;max-width:68ch}
 .appearances{background:var(--night);color:var(--cream)}
 .appearances .eyebrow{color:#fed4a5}
-.appearance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.8rem;margin-top:2.4rem}
-.appearance-grid article{border-top:1px solid #bbac9396;padding:1.5rem 0 1.7rem}
+.appearance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.8rem;margin:2.4rem 0 0;padding:0;list-style:none}
+.appearance-grid > li{border-top:1px solid #bbac9396;padding:1.5rem 0 1.7rem}
 .appearance-grid h3{font-size:clamp(1.5rem,3vw,2.25rem)}
 .appearance-grid p:last-child{margin-top:.65rem;color:#e9dfce;max-width:48ch}
 .gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem;margin-top:2.75rem;align-items:start}
@@ -99,6 +99,11 @@ figcaption{font-size:.82rem;line-height:1.45;margin-top:.65rem;color:var(--muted
 .gallery-grid img{background:#131817;border:1px solid var(--sand-line);object-fit:contain}
 .gallery-grid figcaption{margin:.8rem 0 0;max-width:68ch}
 .gallery-grid figcaption strong{display:block;color:var(--ink);font-size:1.05rem;margin-bottom:.18rem}
+.full-figure{display:block}
+.full-figure span{display:inline-block;margin-top:.4rem;text-decoration:underline;text-underline-offset:.2em}
+.gallery-grid details{margin-top:.45rem}
+.gallery-grid details summary{width:fit-content;cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+.gallery-grid details p{margin-top:.35rem}
 @media(max-width:47rem){.hero-caption{right:1.25rem}.earth-note{padding-inline:1.1rem}.appearance-grid,.gallery-grid{grid-template-columns:1fr}.gallery-grid .wide{grid-column:auto}.hero-content{padding-bottom:5.7rem}}
 @media(max-width:34rem){.hero-caption{text-align:left;left:1.25rem;right:1.25rem;bottom:.6rem;max-width:none}.hero-controls{bottom:2.9rem}.hero-content{padding-bottom:7.25rem}.bar nav{gap:.05rem .75rem}.bar nav a{min-height:2.45rem}}
 
@@ -118,7 +123,7 @@ figcaption{font-size:.82rem;line-height:1.45;margin-top:.65rem;color:var(--muted
 .button:focus-visible,.hero-controls button:focus-visible{outline-color:var(--focus)}
 .hero-controls button{background:rgba(var(--hero-deep),.9);border-color:var(--stroke)}
 .hero-controls button:hover{background:var(--focus);color:var(--night)}
-.appearance-grid article{border-color:var(--stroke)}
+.appearance-grid > li{border-color:var(--stroke)}
 .collaborations{margin-top:3rem;border-top:1px solid var(--sand-line);padding-top:1.6rem}
 .collaborations dl{margin:1.3rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1.5rem}
 .collaborations dl div{padding:1rem 0;border-top:1px solid var(--sand-line)}
