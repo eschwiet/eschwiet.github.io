@@ -183,6 +183,7 @@ figcaption{font-size:.82rem;line-height:1.45;margin-top:.65rem;color:var(--muted
 .publication-image img{background:radial-gradient(ellipse at 50% 48%,#214d67,#0a1c2f 75%)}
 .publication-image figcaption{margin-top:.52rem}
 .section-heading .lead{max-width:38rem}
+.accessibility-statement > h2 { margin-block-start: clamp(2rem, 4vw, 3rem); }
 .feature-controls .reel-motion:focus-visible{position:static;width:auto;height:auto;margin:0;padding:0 .75rem;overflow:visible;clip:auto;white-space:normal}
 @media(max-width:48rem){.publications{grid-template-areas:"publication-heading" "papers" "publication-image";grid-template-rows:auto auto auto}.publication-image{max-width:23rem}}
 
