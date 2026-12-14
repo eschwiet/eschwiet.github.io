@@ -172,6 +172,14 @@ figcaption{font-size:.82rem;line-height:1.45;margin-top:.65rem;color:var(--muted
 .earth-model{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(1.4rem,4vw,3.2rem);max-width:none}
 .earth-model-copy h3+p{margin-top:.8rem}
 .earth-motion video{background:#071522;width:100%;height:auto;aspect-ratio:1760/737;display:block}
+.earth-video-frame { position: relative; }
+.earth-video-preview[hidden] { display: none; }
+.earth-video-preview:not([hidden]) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.earth-video-actions:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; margin-block: .7rem; }
+.earth-video-actions :is(button, a) { display: inline-flex; align-items: center; min-height: 44px; font: inherit; }
+.earth-video-actions button { padding: .35rem .85rem; color: var(--ink); background: var(--paper); border: 1px solid var(--accent); border-radius: 999px; cursor: pointer; }
+.earth-video-actions button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.earth-video-actions a { color: var(--accent); }
 .earth-motion figcaption strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:.25rem}
 @media(max-width:48rem){.earth-model{grid-template-columns:1fr}}
 

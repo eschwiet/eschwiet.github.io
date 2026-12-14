@@ -8,7 +8,7 @@
   <meta name="google-site-verification" content="dZo-BvNu99uyeW5x6z1UH6U6lBOmxFE1zsJCiIwt-TE">
   <title>Edward W. Schwieterman | Astrobiologist at UC Riverside</title>
   <link rel="canonical" href="https://eddieschwieterman.com/">
-  <link rel="stylesheet" href="style.55a510b4.css?v=20261209-header">
+  <link rel="stylesheet" href="style.55a510b4.css?v=20261213-video-controls">
   <style>
     .earth-history-figure { margin-top: 1rem; max-width: 36rem; }
     .earth-history-figure figcaption { margin-top: .5rem; }
@@ -31,7 +31,7 @@
   </style>
   <script defer src="gallery.1b3657ec.js"></script>
   <script defer src="site-header.js"></script>
-  <script defer src="earth-spectrum-video.js"></script>
+  <script defer src="earth-spectrum-video.js?v=20261213-video-controls"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -234,7 +234,14 @@
           <p>Seen from far away, Earth would be a point of light. In this simulation, its reflected spectrum changes as clouds, continents, and oceans rotate into view and the visible fraction of its dayside changes.</p>
           </div>
           <figure class="earth-motion">
-            <video id="earth-spectrum-video" controls loop muted preload="none" playsinline poster="assets/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating Earth and its changing reflected-light spectrum" aria-describedby="earth-video-credit" src="assets/earth-from-moon-spectrum.mp4"></video>
+            <div class="earth-video-frame">
+              <video id="earth-spectrum-video" controls loop muted preload="none" playsinline poster="assets/earth-spectrum-poster.jpg" width="1760" height="737" aria-label="Simulated rotating Earth and its changing reflected-light spectrum" aria-describedby="earth-video-credit" src="assets/earth-from-moon-spectrum.mp4"></video>
+              <img class="earth-video-preview" src="assets/earth-spectrum-poster.jpg" width="1760" height="737" alt="" loading="lazy" hidden>
+            </div>
+            <div class="earth-video-actions" hidden>
+              <button type="button" aria-controls="earth-spectrum-video">Play animation</button>
+              <a href="assets/earth-from-moon-spectrum.mp4" target="_blank" rel="noopener" aria-label="Open full-size video in a new tab">Open full-size video</a>
+            </div>
             <figcaption id="earth-video-credit"><strong>Earth as seen from the Moon, a stand-in for a distant exoplanet</strong> This simulation shows how the reflected-light spectrum of the whole visible disk changes as Earth rotates and changes phase. Animation by Jacob Lustig-Yaeger; modeled spectra by Eddie Schwieterman with the Virtual Planetary Laboratory team.</figcaption>
             <details>
               <summary>Text description of the silent animation</summary>
